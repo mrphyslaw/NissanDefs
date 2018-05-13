@@ -94,8 +94,6 @@
 <table name="Primary O2 Heaters DTC Fix (P0031, P0032, P0051, P0052)" storageaddress="0x4B69" />
 <table name="Secondary O2 Heaters DTC Fix (P0037, P0038, P0057, P0058)" storageaddress="0x4C74" />
 <table name="VIAS Solenoid CEL (P1800)" storageaddress="0x81d0" />
-<table name="NATS" storageaddress="0x4a29" />
-<table name="CID1100" storageaddress="0x2110"/>
 
 <checksum type="std" start="0" end="0x7FFFF" sumloc="0x51c0" xorloc="0x51b8" />
 
