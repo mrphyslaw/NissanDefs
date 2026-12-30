@@ -7,30 +7,30 @@
 
     <table type="3D" name="Timing1" category="Ignition Timing" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="NA" expression="x" to_byte="x" format="0" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Ignition Timing Map. This is thought to be tied to coolant temp and only run when the coolant temp is under a certain set point. This needs to be kept close to the "Timing Main Low Detonation" map.</description>
     </table>
 <table type="3D" name="Timing Main Low Detonation" category="Ignition Timing" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="NA" expression="x" to_byte="x" format="0" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>This is the main timing table that the ECU uses when there is not excessive knock and everything is functioning correctly.</description>
     </table>
 <table type="3D" name="Timing High Detonation" category="Ignition Timing" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="NA" expression="x" to_byte="x" format="0" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>This timing map is used by the ecu when it detects excesive amounts of knock, or it detects that the knock sensor is not working or is not present. This table should ALWAYS be lower than the main low detonation table.</description>
@@ -38,10 +38,10 @@
 
 <table type="3D" name="Intake Cam Timing (8x8)" category="Variable Cam Timing" storagetype="uint8" endian="big" sizex="8" sizey="8" userlevel="1" logparam="?">
       <scaling units="Degrees Advance" expression="(x-128)*.5" to_byte="(x*2)+128" format="0.00" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Advance of the intake camshaft in degrees.</description>
@@ -49,10 +49,10 @@
 	
 	<table type="3D" name="Intake Cam Timing Cold (8x8)" category="Variable Cam Timing" storagetype="uint8" endian="big" sizex="8" sizey="8" userlevel="1" logparam="?">
       <scaling units="Degrees Advance" expression="(x-128)*.5" to_byte="(x*2)+128" format="0.00" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Advance of the intake camshaft in degrees.</description>
@@ -60,10 +60,10 @@
 
 <table type="3D" name="Intake Cam Timing (16x16)" category="Variable Cam Timing" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="Degrees Advance" expression="(x-128)*.5" to_byte="(x*2)+128" format="0.00" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Advance of the intake camshaft in degrees.</description>
@@ -71,10 +71,10 @@
 
 <table type="3D" name="Intake Cam Timing (4x4)" category="Variable Cam Timing" storagetype="uint8" endian="big" sizex="4" sizey="4" userlevel="1" logparam="?">
       <scaling units="Degrees Advance" expression="(x-128)*.5" to_byte="(x*2)+128" format="0.00" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Adjusts intake camshaft opening in lower RPM/load range. Possibly related to VIAS?</description>
@@ -82,10 +82,10 @@
 
 <table type="3D" name="Exhaust Cam Timing" category="Variable Cam Timing" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="Degrees Retard" expression="(x-128)*.5" to_byte="(x*2)+128" format="0.00" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Retard of the exhaust camshaft in degrees.</description>
@@ -94,10 +94,10 @@
 
 <table type="3D" name="Fuel Compensation" category="Fuel" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="NA" expression="(x/128)*100" to_byte="(x/100)*128" format="0.00" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="Load" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Engine load" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x" to_byte="x" format="0" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>This is an enrichment table for the ECU. Values above 100 are adding fuel, and values below 100 remove fuel.</description>
@@ -105,10 +105,10 @@
 	
 	<table type="3D" name="Fuel Compensation Cold" category="Fuel" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="NA" expression="(x/128)*100" to_byte="(x/100)*128" format="0.00" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="Load" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Engine load" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x" to_byte="x" format="0" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>This is an enrichment table for the ECU. Values above 100 are adding fuel, and values below 100 remove fuel.</description>
@@ -116,10 +116,10 @@
 
 <table type="3D" name="Fuel Target" category="Fuel" storagetype="uint8" endian="big" sizex="8" sizey="8" userlevel="1" logparam="?">
       <scaling units="AFR(Gasoline Scale)" expression="14.7/(x*.0078125)" to_byte="(14.7/x)/.0078125" format="0.00" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".1" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Air fuel ratio that is targeted by the ECU. If this value doesn't match when logging other paramaters need to be adjusted, like fuel compensation, and/or maf scaling.</description>
@@ -127,7 +127,7 @@
 
 <table type="2D" name="CL Fuel Scalar" category="Fuel" storagetype="uint8" endian="big" sizey="8" userlevel="1" logparam="?">
       <scaling units="Lambda" expression="x/128" to_byte="x*128" format="0.00" fineincrement=".02" coarseincrement=".1" />
-      <table type="Static Y Axis" name="RPM" sizey="8">
+      <table type="Static Y Axis" name="Engine speed (rpm)" sizey="8">
 		<data>0</data>
 		<data>800</data> 
 		<data>1600</data>
@@ -142,10 +142,10 @@
 
 <table type="3D" name="Fuel Target 16x16" category="Fuel" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="AFR(Gasoline Scale)" expression="14.7/(x*.0078125)" to_byte="(14.7/x)/.0078125" format="0.00" fineincrement=".2" coarseincrement="1" />
-      <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+      <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="Load" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".1" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="RPM" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Air fuel ratio that is targeted by the ECU. If this value doesn't match when logging other paramaters need to be adjusted, like fuel compensation, and/or maf scaling.</description>
@@ -171,7 +171,7 @@
 
 <table type="2D" name="MAF idle voltage limits (USRV)" category="Airflow" storagetype="uint16" endian="big" sizey="2" userlevel="1">
    <scaling units="MAF Voltage (V)" expression="x*0.005" to_byte="x/0.005" format="0.000" fineincrement=".005" coarseincrement=".100" />
-   <table type="Static Y Axis" name="MAF Idle Voltage limits" sizey="2">
+   <table type="Static Y Axis" name="Mass airflow sensor idle voltage limits" sizey="2">
     <data>Lower</data>
     <data>Upper</data>
    </table>
@@ -180,7 +180,7 @@
 
 <table type="2D" name="MAF voltage limits" category="Airflow" storagetype="uint16" endian="big" sizey="2" userlevel="1">
    <scaling units="MAF Voltage (V)" expression="x*0.005" to_byte="x/0.005" format="0.000" fineincrement=".005" coarseincrement=".100" />
-   <table type="Static Y Axis" name="MAF Voltage limits" sizey="2">
+   <table type="Static Y Axis" name="Mass airflow sensor voltage limits" sizey="2">
     <data>Upper</data>
     <data>Lower</data>
    </table>
@@ -189,7 +189,7 @@
   
  <table type="2D" name="MAF low voltage range_w" category="Airflow" storagetype="uint16" endian="big" sizey="2" userlevel="1">
    <scaling units="MAF Voltage (V)" expression="x*0.005" to_byte="x/0.005" format="0.000" fineincrement=".005" coarseincrement=".100" />
-   <table type="Static Y Axis" name="MAF Low Voltage limits" sizey="2">
+   <table type="Static Y Axis" name="Mass airflow sensor low voltage limits" sizey="2">
     <data>Lower</data>
     <data>Upper</data>
    </table>
@@ -198,7 +198,7 @@
   
  <table type="2D" name="MAF low voltage range_b" category="Airflow" storagetype="uint8" endian="big" sizey="2" userlevel="1">
    <scaling units="MAF Voltage (V)" expression="x*0.005" to_byte="x/0.005" format="0.000" fineincrement=".005" coarseincrement=".100" />
-   <table type="Static Y Axis" name="MAF Low Voltage limits" sizey="2">
+   <table type="Static Y Axis" name="Mass airflow sensor low voltage limits" sizey="2">
     <data>Upper</data>
     <data>Lower</data>
    </table>
@@ -207,7 +207,7 @@
   
   <table type="2D" name="Air/Fuel correction limits, % (MALPRV)" category="Fuel" storagetype="uint8" endian="big" sizey="2" userlevel="1">
    <scaling units="LTFT %" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="5" />
-   <table type="Static Y Axis" name="LTFT limits" sizey="2">
+   <table type="Static Y Axis" name="Long-term fuel trim limits" sizey="2">
     <data>Lower</data>
     <data>Upper</data>
    </table>
@@ -216,7 +216,7 @@
  
  <table type="2D" name="BFS limits, ms (TPRV)" category="Fuel" storagetype="uint16" endian="big" sizey="2" userlevel="1">
    <scaling units="milliseconds" expression="x*0.0005" to_byte="x/0.0005" format="0.00" fineincrement=".01" coarseincrement=".10" />
-   <table type="Static Y Axis" name="base fuel limits" sizey="2">
+   <table type="Static Y Axis" name="Base fuel schedule limits" sizey="2">
     <data>Lower</data>
     <data>Upper</data>
    </table>
@@ -242,7 +242,7 @@
 <table type="2D" name="MAF" category="Airflow" storagetype="uint16" endian="big" sizey="64" userlevel="1">
    <scaling name="unscaled" units="N/A" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="100" />
 
-   <table type="Static Y Axis" name="MAF Sensor (volts)" format="0.00" sizey="64">
+   <table type="Static Y Axis" name="Mass airflow sensor voltage (V)" format="0.00" sizey="64">
    <data>0.0</data>
     <data>0.08</data>
     <data>.16</data>
@@ -313,7 +313,7 @@
 
 <table type="2D" name="Idle Target" category="Misc" storagetype="uint8" endian="big" sizey="16" userlevel="1">
    <scaling units="RPM" expression="x*12.5" to_byte="x/12.5" format="0" fineincrement="1" coarseincrement="100" />
-   <table type="Static Y Axis" name="Coolant Temperature(Fahrenheit)" format="0" sizey="16">
+   <table type="Static Y Axis" name="Coolant temperature (Fahrenheit)" format="0" sizey="16">
    <data>-40</data>
     <data>-22</data>
     <data>-4</data>
@@ -337,7 +337,7 @@
 
 <table type="2D" name="Idle Target 2" category="Misc" storagetype="uint8" endian="big" sizey="16" userlevel="1">
    <scaling units="RPM" expression="x*12.5" to_byte="x/12.5" format="0" fineincrement="1" coarseincrement="100" />
-   <table type="Static Y Axis" name="Coolant Temperature(Fahrenheit)" format="0" sizey="16">
+   <table type="Static Y Axis" name="Coolant temperature (Fahrenheit)" format="0" sizey="16">
    <data>-40</data>
     <data>-22</data>
     <data>-4</data>
@@ -369,7 +369,7 @@
   
   <table type="2D" name="Radiator Fan Switch Point" category="Misc" storagetype="uint8" endian="big" sizey="1" userlevel="1">
    <scaling units="Degrees Fahrenheit" expression="(x-50)*1.8+32" to_byte="(x-32)/1.8+50" format="#" fineincrement="1" coarseincrement="10" />
-   <table type="Static Y Axis" name="Coolant Temp" sizey="2">
+   <table type="Static Y Axis" name="Coolant temperature" sizey="2">
     <data>Coolant Temp</data>
    </table>
    <description>This is the temperature that the radiator fan will turn on.</description>
@@ -377,7 +377,7 @@
   
   <table type="2D" name="Minimum Injector Pulse Width" category="Fuel" storagetype="uint16" endian="big" sizey="1" userlevel="1">
    <scaling units="Milliseconds" expression="x/100" to_byte="x*100" format="0.00" fineincrement=".1" coarseincrement="1" />
-   <table type="Static Y Axis" name=" Minimum Pulse Width " sizey="1">
+   <table type="Static Y Axis" name="Minimum injector pulse width" sizey="1">
     <data></data>
    </table>
    <description>Minimum amount that the injector can pulse in milliseconds.</description>
@@ -406,7 +406,7 @@
   
   <table type="2D" name="Injector Latency at 14V" category="Fuel" storagetype="uint8" endian="big" sizey="1" userlevel="1">
    <scaling units="Milliseconds" expression="x*.02" to_byte="x/.02" format="0.000ms" fineincrement=".02" coarseincrement=".1" />
-   <table type="Static Y Axis" name=" Latency @ 14V " sizey="1">
+   <table type="Static Y Axis" name="Injector latency at 14 V" sizey="1">
     <data></data>
    </table>
    <description>Injector Open Time in Milliseconds</description>
@@ -414,7 +414,7 @@
   
   <table type="2D" name="Fuel Injector Latency Adder" category="Fuel" storagetype="uint8" endian="big" sizey="1" userlevel="1">
    <scaling units="Milliseconds Per Volt" expression="x*.002" to_byte="x/.002" format="0.000ms" fineincrement=".002" coarseincrement=".01" />
-   <table type="Static Y Axis" name=" Injector Latency Adder " sizey="1">
+   <table type="Static Y Axis" name="Injector latency adder" sizey="1">
     <data></data>
    </table>
    <description>This is the value in milliseconds that is added to the "injector latency 14V table for every 1v drop in voltage. IE: if latency at 14v is 2ms and the adder is 1ms then the latency at 13v would be 3ms.</description>
@@ -422,7 +422,7 @@
 
   <table type="2D" name="Cranking Enrichment" category="Fuel" storagetype="uint16" endian="big" sizey="8" userlevel="1">
    <scaling units="Percentage" expression="x/32768" to_byte="x*32768" format="0.00%" fineincrement=".1" coarseincrement="10" />
-   <table type="Static Y Axis" name="Degrees Fahrenheit" sizey="8">
+   <table type="Static Y Axis" name="Temperature (Fahrenheit)" sizey="8">
     	<data>     -40    </data>
     	<data>     -4     </data>
 		<data>     32     </data>
@@ -441,7 +441,7 @@
       <table type="X Axis" name="?" storagetype="uint16" endian="big" logparam="?">
         <scaling units="N/A" expression="x/655.35" to_byte="x*655.35" format="0.00" fineincrement="10" coarseincrement="100" />
       </table>
-	  <table type="Y Axis" name="Engine Speed" storagetype="uint8" endian="big" logparam="?">
+	  <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
 	  <!-- ECU actually scales *16 internally for calculations, but until more is known, just 1:1 here -->
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="1" coarseincrement="10" />
       </table>
@@ -454,7 +454,7 @@
       <table type="X Axis" name="?" storagetype="uint16" endian="big" logparam="?">
         <scaling units="N/A" expression="x/655.35" to_byte="x*655.35" format="0.00" fineincrement="10" coarseincrement="100" />
       </table>
-	  <table type="Y Axis" name="Engine Speed" storagetype="uint8" endian="big" logparam="?">
+	  <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
 	  <!-- ECU actually scales *16 internally for calculations, but until more is known, just 1:1 here -->
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="1" coarseincrement="10" />
       </table>
@@ -501,10 +501,10 @@
 <table type="3D" name="Torque Request 1" category="Electronic Throttle" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="NA" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="50" />
       
-	  <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+	  <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="milliseconds" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="Engine Speed" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Experimental table, thought to be tied to a sort of "torque request."</description>
@@ -513,10 +513,10 @@
 	<table type="3D" name="Torque Request 2" category="Electronic Throttle" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="NA" expression="x" to_byte="x" format="0" fineincrement=".2" coarseincrement="1" />
       
-	  <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+	  <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="milliseconds" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="Engine Speed" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Experimental table, thought to be tied to a sort of "torque request."</description>
@@ -525,10 +525,10 @@
 	<table type="3D" name="Torque Request 3" category="Electronic Throttle" storagetype="uint8" endian="big" sizex="16" sizey="16" userlevel="1" logparam="?">
       <scaling units="NA" expression="x" to_byte="x" format="0" fineincrement=".2" coarseincrement="1" />
       
-	  <table type="X Axis" name="BFS" storagetype="uint8" endian="big" logparam="?">
+	  <table type="X Axis" name="Base fuel schedule" storagetype="uint8" endian="big" logparam="?">
         <scaling units="milliseconds" expression="x*0.151875" to_byte="x/0.151875" format="0.00" fineincrement=".2" coarseincrement="1" />
       </table>
-      <table type="Y Axis" name="Engine Speed" storagetype="uint8" endian="big" logparam="?">
+      <table type="Y Axis" name="Engine speed" storagetype="uint8" endian="big" logparam="?">
         <scaling units="RPM" expression="x*50" to_byte="x/50" format="0" fineincrement="50" coarseincrement="100" />
       </table>
       <description>Experimental table, thought to be tied to a sort of "torque request."</description>
@@ -562,7 +562,7 @@
 
 <table type="2D" name="Speed Limiter" category="Limiters" storagetype="uint16" endian="big" sizey="1" userlevel="1">
    <scaling units="" expression="x*.0621371" to_byte="x/.0621371" format="0.00" fineincrement="1" coarseincrement="10" />
-   <table type="Static Y Axis" name="MPH" sizey="2">
+   <table type="Static Y Axis" name="Vehicle speed (mph)" sizey="2">
     <data>K Value</data>
    </table>
    <description>Speed Limiter</description>
@@ -570,7 +570,7 @@
 
 <table type="2D" name="Speed Limiter (km/h)" category="Limiters" storagetype="uint16" endian="big" sizey="1" userlevel="1">
    <scaling units="" expression="x*0.1" to_byte="x/0.1" format="0.0" fineincrement="1" coarseincrement="10" />
-   <table type="Static Y Axis" name="km/h" sizey="2">
+   <table type="Static Y Axis" name="Vehicle speed (km/h)" sizey="2">
     <data>K Value</data>
    </table>
    <description>Speed Limiter</description>
@@ -588,7 +588,7 @@
    <table type="2D" name="Load Base Fuel Schedule" category="Fuel" storagetype="uint16" endian="big" sizey="16" userlevel="1">
    <scaling name="BFS" units="Base Fuel Schedule (milliseconds)" expression="x*0.000490080006" to_byte="x/0.000490080006" format="0.00" fineincrement=".01" coarseincrement="10" />
 
-   <table type="Static Y Axis" name="RPM" format="0" sizey="16">
+   <table type="Static Y Axis" name="Engine speed (rpm)" format="0" sizey="16">
    <data>0</data>
     <data>400</data>
     <data>800</data>
